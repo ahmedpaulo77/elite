@@ -1,0 +1,362 @@
+.hero {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: 0 3rem;
+  padding-top: 80px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-badge {
+  display: inline-block;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  font-size: 0.7rem;
+  letter-spacing: 3px;
+  padding: 0.3rem 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.hero-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.8rem, 5vw, 5rem);
+  line-height: 1.1;
+  margin-bottom: 1rem;
+}
+
+.hero-title em {
+  color: var(--gold);
+}
+
+.hero-subtitle {
+  color: rgba(255,255,255,0.5);
+  line-height: 1.8;
+  max-width: 440px;
+  margin-bottom: 2.5rem;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.hero-image-side {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.hero-img-placeholder {
+  width: 380px;
+  height: 520px;
+  position: relative;
+}
+
+.hero-img-placeholder img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+.hero-img-placeholder img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.hero-tag {
+  position: absolute;
+  bottom: 80px;
+  right: -30px;
+  background: var(--gold);
+  color: var(--black);
+  padding: 0.5rem 1rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.hero-tag2 {
+  position: absolute;
+  top: 80px;
+  left: -30px;
+  background: rgba(10,10,10,0.9);
+  color: var(--gold);
+  border: 1px solid var(--gold);
+  padding: 0.5rem 1rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.stats-bar {
+  border-top: 1px solid rgba(201,168,76,0.2);
+  border-bottom: 1px solid rgba(201,168,76,0.2);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.stat-item {
+  padding: 1.8rem;
+  text-align: center;
+  border-right: 1px solid rgba(201,168,76,0.15);
+}
+
+.stat-item:last-child {
+  border-right: none;
+}
+
+.stat-num {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  color: var(--gold);
+  display: block;
+}
+
+.stat-label {
+  font-size: 0.75rem;
+  color: rgba(255,255,255,0.4);
+  letter-spacing: 2px;
+}
+
+.collections-section {
+  padding: 5rem 3rem;
+}
+
+.collections-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 16px;
+}
+
+.collection-card {
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.collection-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s;
+}
+
+.collection-card:hover img {
+  transform: scale(1.05);
+}
+
+.collection-card-large {
+  height: 460px;
+}
+
+.collection-card-small {
+  height: 222px;
+}
+
+.right-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.card-info {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 1.5rem;
+  background: linear-gradient(transparent, rgba(0,0,0,0.8));
+}
+
+.card-label {
+  font-size: 0.65rem;
+  letter-spacing: 3px;
+  color: var(--gold);
+  display: block;
+  margin-bottom: 0.3rem;
+}
+
+.card-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.2rem;
+}
+
+.products-section {
+  padding: 5rem 3rem;
+  background: rgba(255,255,255,0.02);
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.product-card {
+  cursor: pointer;
+}
+
+.product-img {
+  aspect-ratio: 3/4;
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 1rem;
+}
+
+.product-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s;
+}
+
+.product-card:hover .product-img img {
+  transform: scale(1.05);
+}
+
+.product-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: var(--gold);
+  color: var(--black);
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding: 0.2rem 0.5rem;
+}
+
+.product-name {
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 0.3rem;
+}
+
+.product-category {
+  font-size: 0.7rem;
+  color: rgba(255,255,255,0.4);
+  letter-spacing: 2px;
+  margin-bottom: 0.5rem;
+}
+
+.product-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.product-price {
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.old-price {
+  color: rgba(255,255,255,0.3);
+  text-decoration: line-through;
+  font-size: 0.8rem;
+  margin-right: 6px;
+  font-weight: 400;
+}
+
+.offer-banner {
+  margin: 0 3rem 5rem;
+  background: linear-gradient(135deg, #1a1508, #2a2010, #1a1508);
+  border: 1px solid rgba(201,168,76,0.4);
+  padding: 3rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.offer-tag {
+  font-size: 0.7rem;
+  letter-spacing: 3px;
+  color: var(--gold);
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.offer-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+}
+
+.offer-title em {
+  color: var(--gold);
+}
+
+.offer-desc {
+  color: rgba(255,255,255,0.5);
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+}
+
+.countdown {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.count-item {
+  text-align: center;
+}
+
+.count-num {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  color: var(--gold);
+  display: block;
+}
+
+.count-label {
+  font-size: 0.65rem;
+  letter-spacing: 2px;
+  color: rgba(255,255,255,0.4);
+}
+
+.count-divider {
+  font-size: 2rem;
+  color: rgba(201,168,76,0.4);
+  margin-top: -12px;
+}
+
+.newsletter {
+  background: var(--cream);
+  padding: 5rem 3rem;
+  text-align: center;
+}
+
+.newsletter .section-tag {
+  color: #8a6d2e;
+}
+
+.newsletter .section-title {
+  color: var(--black);
+}
+
+.newsletter p {
+  color: #666;
+  max-width: 400px;
+  margin: 0.8rem auto 2rem;
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.email-form {
+  display: flex;
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+.email-input {
+  flex: 1;
+  padding: 0.9rem 1.2rem;
+  border: 1px solid #d4b870;
+  background: white;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.85rem;
+  outline: none;
+}
